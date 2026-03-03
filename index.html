@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر محمد الهواري للملابس الرجالية</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="https://wa.me/212660954110" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>اطلب عبر واتساب</span>
+    </a>
+
+    <nav class="navbar">
+        <div class="logo">متجر محمد الهواري</div>
+        <ul class="nav-links">
+            <li><a href="#collection">معرضنا</a></li>
+            <li><a href="#location">موقعنا</a></li>
+            <li><a href="#order">طلب المنتج</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="zoom-in">
+            <h1>أناقة الرجل العصري تبدأ من هنا</h1>
+            <p>أجود الملابس الرجالية مع محمد الهواري</p>
+            <a href="#collection" class="btn">اكتشف مجموعتنا</a>
+        </div>
+    </header>
+
+    <section class="about-store" data-aos="fade-up">
+        <div class="info-box">
+            <i class="fas fa-shipping-fast" style="font-size: 2.5rem; color: #d4af37; margin-bottom: 15px;"></i>
+            <p>في متجرنا، نوفر لكم كل ما يحتاجه الرجل من ملابس عصرية بجودة عالية. نحن حريصون على تجديد مجموعتنا باستمرار، حيث نوفر <strong>موديلات جديدة وحصرية كل شهر كأقصى تقدير</strong> لنضمن لكم دائماً أفضل إطلالة.</p>
+        </div>
+    </section>
+
+    <section id="collection" class="gallery-container">
+        <h2 class="section-title" data-aos="fade-down">أحدث الموديلات</h2>
+        <div class="modern-gallery">
+            <script>
+                // كود جافاسكريبت صغير باش يكتب ليك 21 كارت أوتوماتيكيا
+                for (let i = 1; i <= 21; i++) {
+                    document.write(`
+                        <div class="product-card" data-aos="fade-up">
+                            <img src="images/${i}.jpg" alt="موديل ${i}" onerror="this.src='https://via.placeholder.com/300x400?text=Image+${i}'">
+                            <div class="product-info"><h3>متاح مع كمية متنوعة</h3></div>
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+    </section>
+
+    <section id="location" class="location-section" data-aos="fade-up">
+        <h2 class="section-title">موقعنا على الخريطة</h2>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d395.7281635715994!2d-8.803655589787331!3d30.50745513684649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sfr!2sma!4v1772471299065!5m2!1sfr!2sma" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+   
+
+    <footer class="footer-custom">
+        <div class="social-links">
+            <a href="https://facebook.com/محمد الموين" target="_blank"><i class="fab fa-facebook"></i> فيسبوك</a>
+            <a href="https://instagram.com/lmwyn349" target="_blank"><i class="fab fa-instagram"></i> إنستغرام</a>
+            <a href="https://wa.me/212660954110" target="_blank"><i class="fab fa-whatsapp"></i> 0660954110</a>
+        </div>
+        <p class="copyright">&copy; 2026 متجر محمد الهواري - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
